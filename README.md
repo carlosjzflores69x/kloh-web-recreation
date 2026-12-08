@@ -1,6 +1,6 @@
-# Kloh Web Recreation
+# Floz
 
-A small, framework-free open-source recreation of the Kloh app-builder web interface.
+A small, framework-free open-source idea playground with a playful app preview.
 
 ## Run locally
 
@@ -17,4 +17,4 @@ Open `http://localhost:4173`.
 3. Select **Deploy from a branch**.
 4. Choose `main` and `/ (root)`.
 
-The interface and assets are bundled locally. This recreation is not affiliated with or endorsed by Kloh or Endev LLC.
+The interface and assets are bundled locally. Floz is a front-end demo only; prompts are not submitted to a service, and there is no account, checkout, or payment functionality. It is not affiliated with any third-party app builder.

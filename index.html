@@ -3,49 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f0e8">
-  <title>Kloh - open source recreation</title>
-  <meta name="description" content="An open-source recreation of the Kloh app builder interface.">
+  <meta name="theme-color" content="#11142b">
+  <title>Floz — Make room for ideas</title>
+  <meta name="description" content="Floz is a playful open-source playground for your next app idea.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="stage" id="top">
     <header class="topbar">
-      <a class="wordmark" href="#" aria-label="Kloh home"><span class="puff">k</span> kloh</a>
-      <a class="github-link" href="https://github.com/" aria-label="Open GitHub">GitHub</a>
+      <a class="wordmark" href="#" aria-label="Floz home"><img class="brand-mark" src="assets/floz-mark.svg" alt=""> floz<span class="wordmark-dot">.</span></a>
+      <a class="github-link" href="https://github.com/carlosjzflores69x/kloh-web-recreation" aria-label="Open the Floz source on GitHub">View source <span aria-hidden="true">↗</span></a>
     </header>
 
-    <section class="center" aria-label="Kloh app preview">
-      <div class="phone">
-        <div class="screen">
-          <div class="springboard" id="springboard">
-            <h1>Say it.<br><span>Kloh.</span> It&rsquo;s an app.</h1>
-            <ol class="how">
-              <li style="--delay:.15s"><span class="emoji sky">💬</span>Tell Kloh your idea</li>
-              <li style="--delay:.27s"><span class="emoji butter">✨</span>Kloh makes the app</li>
-              <li style="--delay:.39s"><span class="emoji blush">🚀</span>It goes in the App Store</li>
-              <li style="--delay:.51s"><span class="emoji mint">📱</span>You enjoy your app</li>
-            </ol>
-            <p class="empty">Type your idea below 👇</p>
-          </div>
+    <section class="center" aria-label="Floz app idea playground">
+      <div class="intro">
+        <p class="eyebrow"><span class="live-dot"></span> A LITTLE SPACE FOR BIG IDEAS</p>
+        <h1>Make room<br>for <em>ideas.</em></h1>
+        <p class="intro-copy">Start with a what-if. Watch it turn into a playful app concept, one little spark at a time.</p>
+        <div class="feature-pills" aria-label="How it works">
+          <span><b>01</b> Dream it</span><span><b>02</b> Shape it</span><span><b>03</b> Make it yours</span>
+        </div>
+        <span class="no-payments"><span aria-hidden="true">✦</span> Open source demo · No sign-up or payment</span>
+      </div>
 
-          <div class="building" id="building" aria-live="polite">
-            <div class="big-icon" id="bigIcon">✨</div>
-            <div class="build-name" id="buildName">Your app</div>
-            <div class="stage-label"><span id="stageLabel">Imagining</span><span class="dots"></span></div>
-            <div class="progress"><div id="progress"></div></div>
-          </div>
+      <div class="preview-wrap">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="float-sticker sticker-sparkle" aria-hidden="true">✳</div>
+        <div class="float-sticker sticker-smile" aria-hidden="true">☺</div>
+        <div class="phone">
+          <div class="screen">
+            <div class="springboard" id="springboard">
+              <div class="screen-topline"><span>YOUR IDEA SPACE</span><span class="screen-avatar">f</span></div>
+              <p class="screen-kicker">MONDAY, MAY 12</p>
+              <h2>Start small.<br><span>Think big.</span></h2>
+              <p class="screen-note">A good idea can start anywhere.</p>
+              <div class="idea-card">
+                <div class="idea-card-top"><span class="idea-icon">✿</span><span class="idea-tag">FRESH IDEA</span><span class="idea-arrow">↗</span></div>
+                <h3>A tiny garden<br>in your pocket</h3>
+                <p>Grow a little green, one day at a time.</p>
+                <div class="idea-card-bottom"><span>EXPLORE CONCEPT</span><span>✦</span></div>
+              </div>
+              <div class="screen-footer"><span>MADE OF CURIOSITY</span><span>✳ &nbsp; 01 / 03</span></div>
+            </div>
 
-          <div class="island"></div>
-          <div class="statusbar"><span id="clock">9:41</span><span class="status-icons" aria-hidden="true">▮▮▮ ᯤ ◉</span></div>
-          <div class="home-indicator"></div>
+            <div class="building" id="building" aria-live="polite">
+              <div class="big-icon" id="bigIcon">✨</div>
+              <div class="build-name" id="buildName">Your app</div>
+              <div class="stage-label"><span id="stageLabel">Imagining</span><span class="dots"></span></div>
+              <div class="progress"><div id="progress"></div></div>
+            </div>
+
+            <div class="island"></div>
+            <div class="statusbar"><span id="clock">9:41</span><span class="status-icons" aria-hidden="true">▮▮▮ ᯤ ◉</span></div>
+            <div class="home-indicator"></div>
+          </div>
         </div>
       </div>
     </section>
 
     <footer class="bottom">
       <form class="composer" id="composer">
-        <input id="idea" aria-label="Describe your app" autocomplete="off" placeholder="Make me a calorie tracker…">
+        <span class="composer-spark" aria-hidden="true">✳</span>
+        <input id="idea" aria-label="Describe your app idea" autocomplete="off" placeholder="What if your plants could text you?">
         <button class="send" id="send" type="submit" aria-label="Create app" disabled>
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M10 16V4M10 4l-5 5M10 4l5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -56,26 +76,24 @@
   </main>
 
   <section class="about" aria-labelledby="about-title">
-    <a class="about-text" href="https://kloh.ai/">New: text Kloh an app idea and get your own iPhone app <span aria-hidden="true">→</span></a>
     <details class="about-more">
-      <summary>What is Kloh?</summary>
-      <h2 id="about-title">Kloh AI turns your app idea into a real app in the App Store.</h2>
-      <p class="lead">Tell Kloh what you want, in your own words. Kloh builds the iPhone app, puts it on your phone to try, and ships it to the App Store for you. No code, no Xcode, no setup.</p>
+      <summary>About Floz</summary>
+      <h2 id="about-title">A playful space for your next big idea.</h2>
+      <p class="lead">Drop in a thought and watch the interface come together. Floz is an open-source front-end demo: the build animation is just for fun, your prompt stays in this browser, and there are no accounts, checkouts, or fees.</p>
       <ol class="steps">
-        <li><b>Say it.</b> “A calorie tracker.” “An app for my bakery.” Short is fine.</li>
-        <li><b>Watch it appear.</b> Your app is built in minutes, and you change anything by asking.</li>
-        <li><b>Ship it.</b> One button, and Kloh handles Apple: the listing, screenshots, privacy policy and review.</li>
+        <li><b>Dream it.</b> Start with a tiny thought or a big “what if?”</li>
+        <li><b>Shape it.</b> See your idea turn into a colorful concept.</li>
+        <li><b>Make it yours.</b> Remix the open-source project and make something new.</li>
       </ol>
-      <p class="lead">Prefer texting? <a href="https://kloh.ai/">Kloh by text</a> builds personal iPhone apps from one text message.</p>
+      <p class="lead"><a href="https://github.com/carlosjzflores69x/kloh-web-recreation">Explore the source on GitHub <span aria-hidden="true">↗</span></a></p>
       <div class="faq">
-        <div><h3>Do I need to know how to code?</h3><p>No. Describe your app in plain words and Kloh writes all of it.</p></div>
-        <div><h3>Do I need a Mac or Xcode?</h3><p>No. It works in any browser on a computer or phone.</p></div>
-        <div><h3>How does my app get into the App Store?</h3><p>Kloh prepares App Store Connect, screenshots, description, privacy policy and review.</p></div>
-        <div><h3>Can I try my app on my iPhone first?</h3><p>Yes. Test it through TestFlight and receive updates in seconds.</p></div>
+        <div><h3>Does this make a real app?</h3><p>No, the build sequence is a front-end animation, not an app generator.</p></div>
+        <div><h3>Is my idea sent anywhere?</h3><p>No. This demo runs in your browser and doesn’t submit your text to a service.</p></div>
+        <div><h3>Can I remix it?</h3><p>Absolutely. The source is open on GitHub and ready for your ideas.</p></div>
       </div>
     </details>
     <footer class="about-links">
-      <a href="#">Privacy</a><a href="#">Terms</a><a href="mailto:inquiries.kloh.ai@gmail.com">Contact</a>
+      <a href="https://github.com/carlosjzflores69x/kloh-web-recreation">GitHub source ↗</a><span>Built for curious minds.</span><a href="#top">Back to top ↑</a>
     </footer>
   </section>
   <script src="script.js"></script>
